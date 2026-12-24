@@ -12,8 +12,6 @@ Anyway, one day it pissed me off enough to write this. Figured I wasn't the only
 
 The Surface and the keyboard each report which mode they’re in. When I tilt mine sideways, both switch from laptop mode (`03`) to book mode (`06`). That’s when the keys and trackpad stop responding.
 
-What took me a while to figure out is that those two numbers don’t have to match.
-
 When both report `06`, Flex double-checks the readings right away and asks just the keyboard to go back to `03`. The Surface stays in book mode and I can keep typing.
 
 If you close, fold or detach the keyboard and Flex sees it, it waits until you’re back in laptop mode before it steps in again.
