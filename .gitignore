@@ -1,0 +1,11 @@
+*.exe
+*.ico
+*.pdb
+preview*.png
+*.zip
+*.log
+.vs/
+bin/
+obj/
+private/
+*Tests.cs
